@@ -1,0 +1,14 @@
+El proyecto en estado inicial cuenta con los siguientes archivos y carpetas:
+- app.py: archivo principal que contiene la logica del sistema RAG
+- .venv: entorno virtual creado con uv para las dependencias
+- README.md: archivo de descripcion del proyecto
+- guia.txt: archivo de guia para el usuario
+
+El entorno virtual fue creado con uv con el siguiente comando a ejecutar en la terminal:
+uv venv
+
+Para activar el entorno virtual se debe ejecutar el siguiente comando en la terminal:
+uv sync
+
+Para desactivar el entorno virtual se debe ejecutar el siguiente comando en la terminal:
+source .venv/Scripts/activate
